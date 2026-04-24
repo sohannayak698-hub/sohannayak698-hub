@@ -12,10 +12,6 @@ Email Me 👉 ✉️ **sohannayak698@gmail.com** For Collaboration/Project or An
 - 📫 **How to reach me:** Sohannayak698@gmail.com
 - 😄 **Pronouns:** Sohan
 - ⚡ **Fun fact:** I Love to learn more
-  
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Sohan Nayak) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sohankuamr02) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sohan Nayak) 
-<!-- Snake Game Repo View -->
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
